@@ -1,0 +1,11 @@
+{
+    "name": "wielts-verify",
+    "version": "1.0.0",
+    "description": "Verification scripts",
+    "main": "verify_node.js",
+    "type": "module",
+    "dependencies": {
+        "@google/genai": "*",
+        "zod": "^3.22.4"
+    }
+}

@@ -1,0 +1,15 @@
+# Systems
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+tests/node_modules/
+
+# Environment
+.env
+.env.local
+*.log
+
+# Supabase
+supabase/.temp/

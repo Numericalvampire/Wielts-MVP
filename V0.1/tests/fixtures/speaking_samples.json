@@ -1,0 +1,52 @@
+[
+    {
+        "id": "sample_001_band_9",
+        "part": "part1",
+        "question_text": "Tell me about your hometown.",
+        "transcript": "I come from a small, picturesque village nestled in the Swiss Alps called Grindelwald. It's renowned for its breathtaking scenery—towering, snow-capped peaks and verdant valleys that seem to stretch on forever. Growing up there was truly idyllic; we had a tight-knit community where everyone knew each other, and the pace of life was refreshingly slow compared to the bustle of a modern metropolis. I have incredibly fond memories of hiking in the mountains during the summer and skiing in the winter.",
+        "expected_band_range": [
+            8.5,
+            9.0
+        ]
+    },
+    {
+        "id": "sample_002_band_6",
+        "part": "part1",
+        "question_text": "Tell me about your hometown.",
+        "transcript": "My hometown is a city in China. It is big and have many people. The food is very good, I like spicy food. There are many tall buildings and the traffic is sometimes bad. I lived there for 20 years before I come here. It is a good place but sometimes too noisy.",
+        "expected_band_range": [
+            5.5,
+            6.5
+        ]
+    },
+    {
+        "id": "sample_003_band_4",
+        "part": "part1",
+        "question_text": "Tell me about your hometown.",
+        "transcript": "My home... is village. Very small. People... farmers. I like... quiet. No cars. Good.",
+        "expected_band_range": [
+            3.5,
+            4.5
+        ]
+    },
+    {
+        "id": "sample_004_part2_band_7",
+        "part": "part2",
+        "question_text": "Describe a journey that you remember well.",
+        "transcript": "I'd like to talk about a road trip I took with my friends last summer. We decided to drive from San Francisco to Los Angeles along the Pacific Coast Highway. It was an unforgettable experience because the ocean views were absolutely stunning. We rented a convertible, which was quite expensive, but totally worth it. We stopped at several beaches along the way to take photos and just enjoy the sun. One thing that went wrong was that we got a flat tire near Big Sur, but luckily a friendly local helped us fix it quickly. Overall, it was a bonding experience for us.",
+        "expected_band_range": [
+            7.0,
+            7.5
+        ]
+    },
+    {
+        "id": "sample_005_off_topic",
+        "part": "part1",
+        "question_text": "Do you like to read books?",
+        "transcript": "I like to play football. Football is very exciting game. I play with my friends every Sunday. We run very fast and score goals.",
+        "expected_band_range": [
+            1.0,
+            4.0
+        ]
+    }
+]

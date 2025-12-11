@@ -1,0 +1,33 @@
+[
+    {
+        "id": "write_001_t2_band_8",
+        "task_type": "task2",
+        "prompt_text": "Some people believe that the best way to solve environmental problems is to increase the price of fuel. To what extent do you agree or disagree?",
+        "response_text": "It is often argued that raising fuel prices is the most effective method to tackle environmental issues. While I agree that higher costs would discourage unnecessary consumption, I believe that alternative measures such as investing in renewable energy and improving public transport are equally important. \n\nFirstly, increasing the price of petrol and diesel would undoubtedly reduce private car usage. If driving becomes prohibitively expensive, commuters will be forced to seek alternatives such as buses or bicycles. This shift would immediately lower carbon emissions. For instance, in London, the Congestion Charge has successfully reduced traffic and pollution levels in the city center. \n\nHowever, price hikes alone are a blunt instrument. They disproportionately affect low-income earners who rely on their vehicles for work. Furthermore, without viable alternatives, people are left with no choice but to pay the higher price, leading to economic hardship rather than environmental benefit. Therefore, governments must simultaneously invest in affordable and reliable public transport networks to provide a realistic alternative to driving. \n\nIn conclusion, while higher fuel prices are a powerful deterrent, they are not a silver bullet. A holistic approach that combines financial disincentives with green infrastructure investment is the only sustainable path forward.",
+        "expected_band_range": [
+            7.5,
+            8.5
+        ]
+    },
+    {
+        "id": "write_002_t1_band_6",
+        "task_type": "task1_academic",
+        "prompt_text": "The chart below shows the number of men and women in further education in Britain in three periods.",
+        "data_context": "1970: Men 100k, Women 40k. 1980: Men 90k, Women 60k. 1990: Men 80k, Women 90k. Trend: Men decreased, Women increased sharply.",
+        "response_text": "The bar chart illustrates how many men and women studied in Britain in 1970, 1980 and 1990. \n\nOverall, the number of women went up a lot, but men went down. In 1970, there were 100,000 men which was the highest number. Women were only 40,000. \n\nIn 1980, the men dropped to 90,000 and women rose to 60,000. Finally in 1990, women overtook men with 90,000 students while men was only 80,000. \n\nSo we can see that women became more interested in education.",
+        "expected_band_range": [
+            6.0,
+            6.5
+        ]
+    },
+    {
+        "id": "write_003_too_short",
+        "task_type": "task2",
+        "prompt_text": "Discuss the advantages of computers.",
+        "response_text": "Computers are very good. They help us study and play games. Everyone has a computer now. It is important.",
+        "expected_band_range": [
+            1.0,
+            3.0
+        ]
+    }
+]

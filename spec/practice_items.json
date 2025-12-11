@@ -1,0 +1,55 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "title": "Practice Item",
+    "properties": {
+        "id": {
+            "type": "string",
+            "format": "uuid"
+        },
+        "module": {
+            "type": "string",
+            "enum": [
+                "writing_academic",
+                "writing_general",
+                "speaking"
+            ]
+        },
+        "task_type": {
+            "type": "string",
+            "enum": [
+                "task_1",
+                "task_2",
+                "part_1",
+                "part_2",
+                "part_3"
+            ]
+        },
+        "prompt_text": {
+            "type": "string",
+            "description": "The actual question text presented to the user."
+        },
+        "image_url": {
+            "type": "string",
+            "description": "Optional URL for charts/graphs (Task 1)."
+        },
+        "topic_tags": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "description": "e.g., ['technology', 'environment', 'hobbies']"
+        },
+        "difficulty_level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+        }
+    },
+    "required": [
+        "id",
+        "module",
+        "task_type",
+        "prompt_text"
+    ]
+}
